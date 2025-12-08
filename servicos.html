@@ -56,23 +56,41 @@
         <p>Para agendamento de serviços, por favor, <a href="#contato">entre em contato</a>.</p>
 
     </main>
-    <footer>
-        <hr>
-        <nav>
-            <h4>Navegação Rápida</h4>
-            <ul>
-                <li><a href="index.html">Início</a></li>
-                <li><a href="produtos.html">Produtos</a></li>
-                <li><a href="servicos.html">Serviços</a></li>
-            </ul>
-        </nav>
-        <section>
-            <h4>Informações de Contato e Legal</h4>
-            <p>Telefone: (51) 99531-0097</p>
-            <p>Email: contato@animais.com.br</p>
-            <p>2025 Ani+ PetShop. Todos os direitos reservados. Projeto Acadêmico.</p>
-            <p>Desenvolvido por: Isabelle dos Santos Franzen</p>
-        </section>
+    <footer class="bg-dark text-white p-3 mt-4">
+        <div class="container text-center">
+            <hr>
+            <nav>
+                <h4>Navegação Rápida</h4>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="servicos.html">Serviços</a></li>
+                </ul>
+            </nav>
+            <section>
+                <h4>Informações de Contato e Legal</h4>
+                <p>Telefone: (51) 99531-0097</p>
+                <p>Email: contato@animais.com.br</p>
+                <p>&copy;2025 Ani+ PetShop. Todos os direitos reservados. Projeto Acadêmico.</p>
+                <p>Desenvolvido por: Isabelle dos Santos Franzen</p>
+            </section>
+        </div>    
     </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+
+    <script>
+        // Função para exibir a data e hora atual
+        function exibirHoraAtual() {
+            const agora = new Date();
+            const formato = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric', hour: '2-digit', minute: '2-digit', second: '2-digit' };
+            const dataHoraFormatada = agora.toLocaleDateString('pt-BR', formato);
+            
+            // Referência ao ID simplificado
+            document.getElementById('data-hora-atual').textContent = 'Data e Hora Atual: ' + dataHoraFormatada;
+        }
+        exibirHoraAtual();
+        setInterval(exibirHoraAtual, 1000); 
+    </script>
 </body>
 </html>
